@@ -1,0 +1,12 @@
+# Normalise line endings; keep data files byte-exact
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.js text eol=lf
+*.csv -text
+*.xlsx binary
+*.nc binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.pdf binary

@@ -1,0 +1,17 @@
+box,dem,level,level_height_m,pct_real_terrain_above_level,pct_ERA5_terrain_above_level,level_minus_ERA5_ground_m,level_minus_station_m,level_vs_ERA5_ground,level_vs_station
+A_0.25deg_between_ERA5_points,COP-GLO30,1000 hPa,101,100.0,100,-266,-1621,BELOW model ground (extrapolated),below station
+A_0.25deg_between_ERA5_points,COP-GLO30,900 hPa,1032,13.329587578452836,0,665,-690,above model ground,below station
+A_0.25deg_between_ERA5_points,COP-GLO30,850 hPa,1531,0.682726650796015,0,1164,-191,above model ground,below station
+A_0.25deg_between_ERA5_points,COP-GLO30,825 hPa,1788,0.0,0,1421,66,above model ground,above station
+A_0.25deg_between_ERA5_points,SRTM-1s,1000 hPa,101,100.0,100,-266,-1621,BELOW model ground (extrapolated),below station
+A_0.25deg_between_ERA5_points,SRTM-1s,900 hPa,1032,13.25670989183251,0,665,-690,above model ground,below station
+A_0.25deg_between_ERA5_points,SRTM-1s,850 hPa,1531,0.6576295616482692,0,1164,-191,above model ground,below station
+A_0.25deg_between_ERA5_points,SRTM-1s,825 hPa,1788,0.0,0,1421,66,above model ground,above station
+B_0.5deg_ERA5_cell_footprint,COP-GLO30,1000 hPa,101,100.0,100,-266,-1621,BELOW model ground (extrapolated),below station
+B_0.5deg_ERA5_cell_footprint,COP-GLO30,900 hPa,1032,3.332158262278105,0,665,-690,above model ground,below station
+B_0.5deg_ERA5_cell_footprint,COP-GLO30,850 hPa,1531,0.17066944021620312,0,1164,-191,above model ground,below station
+B_0.5deg_ERA5_cell_footprint,COP-GLO30,825 hPa,1788,0.0,0,1421,66,above model ground,above station
+B_0.5deg_ERA5_cell_footprint,SRTM-1s,1000 hPa,101,100.0,100,-266,-1621,BELOW model ground (extrapolated),below station
+B_0.5deg_ERA5_cell_footprint,SRTM-1s,900 hPa,1032,3.3139401453124924,0,665,-690,above model ground,below station
+B_0.5deg_ERA5_cell_footprint,SRTM-1s,850 hPa,1531,0.16439561722876317,0,1164,-191,above model ground,below station
+B_0.5deg_ERA5_cell_footprint,SRTM-1s,825 hPa,1788,0.0,0,1421,66,above model ground,above station

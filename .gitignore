@@ -1,0 +1,40 @@
+# ---- data/: track only the listed inputs; everything the scripts write stays local
+data/*
+!data/README.md
+!data/SHA256SUMS.txt
+!data/Vapor_ABU_2023.xlsx
+!data/Vapor_ABU_2023_hourly.csv
+!data/levels_vs_terrain.csv
+!data/box_terrain_stats.csv
+!data/box_hypsometry.csv
+!data/download/
+!data/Press_2023_/
+data/Press_2023_/*
+!data/Press_2023_/Met_abu_.csv
+!data/900_950hPa/
+data/900_950hPa/*
+!data/900_950hPa/README.txt
+!data/900_950hPa/*.nc
+!data/traj/
+data/traj/*
+!data/traj/traj/
+data/traj/traj/*
+!data/traj/traj/README.txt
+!data/traj/traj/tdump*
+# third-party file: track only after redistribution is confirmed (remove the # below)
+# !data/dmc_dmpt.csv
+
+# ---- large files are kept out of git (archive deposit instead)
+*.npz
+sst_abu.nc
+*.tif
+
+# ---- Python / Jupyter / OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+selftest_*/
+*_selftest/
+.DS_Store
+Thumbs.db
+desktop.ini

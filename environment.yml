@@ -1,0 +1,27 @@
+name: abu-isotopes
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - lightgbm
+  - shap
+  - statsmodels
+  - joblib
+  - matplotlib
+  - xarray
+  - netcdf4
+  - openpyxl
+  - pillow
+  - shapely
+  - cartopy
+  - rasterio
+  - cdsapi
+  - ipython
+  - jupyterlab
+  - pip
+  - pip:
+      - global-land-mask

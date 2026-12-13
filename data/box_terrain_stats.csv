@@ -1,0 +1,5 @@
+system:index,box,dem,elev_max,elev_mean,elev_min,elev_p10,elev_p50,elev_p90,.geo
+0,A_0.25deg_between_ERA5_points,COP-GLO30,1715.0186767578125,530.5809185997743,250.65025329589844,292.0052825535778,363.9896508214575,1148.0646465949292,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,A_0.25deg_between_ERA5_points,SRTM-1s,1703,528.7456193518699,241,283.6507805914606,363.5047805542543,1147.5916279069768,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,B_0.5deg_ERA5_cell_footprint,COP-GLO30,1715.0186767578125,393.13995640798964,195.091796875,260.1375834157329,331.8980525363674,555.940682298792,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,B_0.5deg_ERA5_cell_footprint,SRTM-1s,1703,391.4394691509804,193,259.6378210787786,323.51476033387456,547.4115624908437,"{""type"":""MultiPoint"",""coordinates"":[]}"
